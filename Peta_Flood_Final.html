@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_30f5d7247fe075a78277bfcb14890b99 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet-minimap/3.6.1/Control.MiniMap.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet-minimap/3.6.1/Control.MiniMap.css"/>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_30f5d7247fe075a78277bfcb14890b99" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_30f5d7247fe075a78277bfcb14890b99 = L.map(
+                "map_30f5d7247fe075a78277bfcb14890b99",
+                {
+                    center: [7.374944444444438, 3.878111111111108],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 11,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_1f3114f2a83bd69289f1f1264c7d32e1 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_1f3114f2a83bd69289f1f1264c7d32e1.addTo(map_30f5d7247fe075a78277bfcb14890b99);
+        
+    
+            var marker_d56beacc17d746b826523d301aef3e7f = L.marker(
+                [7.40555555555555, 3.89833333333333],
+                {
+}
+            ).addTo(map_30f5d7247fe075a78277bfcb14890b99);
+        
+    
+            var icon_a59d8536d9ba51bee6351b4d9839b6f7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4840c4227b1607206b72672e8b451677 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_66414aa51c0c118cfafa6dd3198cd1b5 = $(`<div id="html_66414aa51c0c118cfafa6dd3198cd1b5" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; width: 200px;">         <h3 style="margin-bottom:10px;">Detail Titik Flood</h3>         <hr style="border: 0.5px solid #ccc;">         <table style="width:100%; border-collapse: collapse; font-size: 14px;">             <tr>                 <td style="padding: 5px 0;"><b>Kategori</b></td>                 <td>: High</td>             </tr>             <tr>                 <td style="padding: 5px 0;"><b>Rainfall</b></td>                 <td>: 73.97 mm</td>             </tr>             <tr>                 <td style="padding: 5px 0;"><b>Slope</b></td>                 <td>: 48.54°</td>             </tr>             <tr>                 <td style="padding: 5px 0;"><b>TWI</b></td>                 <td>: -5.83</td>             </tr>         </table>     </div>     </div>`)[0];
+                popup_4840c4227b1607206b72672e8b451677.setContent(html_66414aa51c0c118cfafa6dd3198cd1b5);
+            
+        
+
+        marker_d56beacc17d746b826523d301aef3e7f.bindPopup(popup_4840c4227b1607206b72672e8b451677)
+        ;
+
+        
+    
+    
+            marker_d56beacc17d746b826523d301aef3e7f.bindTooltip(
+                `<div>
+                     Klik untuk Detail - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d56beacc17d746b826523d301aef3e7f.setIcon(icon_a59d8536d9ba51bee6351b4d9839b6f7);
+            
+    
+            var marker_dc7cfb2144625311bf6488942fc76ed1 = L.marker(
+                [7.33583333333332, 3.92333333333333],
+                {
+}
+            ).addTo(map_30f5d7247fe075a78277bfcb14890b99);
+        
+    
+            var icon_485ca61889c0c3f37bb73ce093f5acd7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ce2420867507151322cfa0c73ba4a2fe = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_89b853d47e491e0bee53a6df31c71c0b = $(`<div id="html_89b853d47e491e0bee53a6df31c71c0b" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; width: 200px;">         <h3 style="margin-bottom:10px;">Detail Titik Flood</h3>         <hr style="border: 0.5px solid #ccc;">         <table style="width:100%; border-collapse: collapse; font-size: 14px;">             <tr>                 <td style="padding: 5px 0;"><b>Kategori</b></td>                 <td>: Moderate</td>             </tr>             <tr>                 <td style="padding: 5px 0;"><b>Rainfall</b></td>                 <td>: 78.60 mm</td>             </tr>             <tr>                 <td style="padding: 5px 0;"><b>Slope</b></td>                 <td>: 69.50°</td>             </tr>             <tr>                 <td style="padding: 5px 0;"><b>TWI</b></td>                 <td>: -7.79</td>             </tr>         </table>     </div>     </div>`)[0];
+                popup_ce2420867507151322cfa0c73ba4a2fe.setContent(html_89b853d47e491e0bee53a6df31c71c0b);
+            
+        
+
+        marker_dc7cfb2144625311bf6488942fc76ed1.bindPopup(popup_ce2420867507151322cfa0c73ba4a2fe)
+        ;
+
+        
+    
+    
+            marker_dc7cfb2144625311bf6488942fc76ed1.bindTooltip(
+                `<div>
+                     Klik untuk Detail - Moderate
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_dc7cfb2144625311bf6488942fc76ed1.setIcon(icon_485ca61889c0c3f37bb73ce093f5acd7);
+            
+    
+            var marker_7e4dd05b4d0499df037670b1ac04647a = L.marker(
+                [7.36583333333332, 3.8325],
+                {
+}
+            ).addTo(map_30f5d7247fe075a78277bfcb14890b99);
+        
+    
+            var icon_e93e8228f54c82e4581296141855464b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_af5ff5f4a10e6f0cd2ad51d7bf297c2a = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_1cec8f62078b80f9a048cce47d284904 = $(`<div id="html_1cec8f62078b80f9a048cce47d284904" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; width: 200px;">         <h3 style="margin-bottom:10px;">Detail Titik Flood</h3>         <hr style="border: 0.5px solid #ccc;">         <table style="width:100%; border-collapse: collapse; font-size: 14px;">             <tr>                 <td style="padding: 5px 0;"><b>Kategori</b></td>                 <td>: Very_High</td>             </tr>             <tr>                 <td style="padding: 5px 0;"><b>Rainfall</b></td>                 <td>: 78.99 mm</td>             </tr>             <tr>                 <td style="padding: 5px 0;"><b>Slope</b></td>                 <td>: 62.88°</td>             </tr>             <tr>                 <td style="padding: 5px 0;"><b>TWI</b></td>                 <td>: -8.86</td>             </tr>         </table>     </div>     </div>`)[0];
+                popup_af5ff5f4a10e6f0cd2ad51d7bf297c2a.setContent(html_1cec8f62078b80f9a048cce47d284904);
+            
+        
+
+        marker_7e4dd05b4d0499df037670b1ac04647a.bindPopup(popup_af5ff5f4a10e6f0cd2ad51d7bf297c2a)
+        ;
+
+        
+    
+    
+            marker_7e4dd05b4d0499df037670b1ac04647a.bindTooltip(
+                `<div>
+                     Klik untuk Detail - Very_High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7e4dd05b4d0499df037670b1ac04647a.setIcon(icon_e93e8228f54c82e4581296141855464b);
+            
+    
+            var marker_6337376cb3c9185959b12d88ebca2b1d = L.marker(
+                [7.4325, 3.86833333333333],
+                {
+}
+            ).addTo(map_30f5d7247fe075a78277bfcb14890b99);
+        
+    
+            var icon_06a0c36cfdcb7a3c567cf952195c4c19 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_44e24c3d3b2b1698057b7d4bd0c5d709 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_280a266d5712085dc7285e3ca4822b26 = $(`<div id="html_280a266d5712085dc7285e3ca4822b26" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; width: 200px;">         <h3 style="margin-bottom:10px;">Detail Titik Flood</h3>         <hr style="border: 0.5px solid #ccc;">         <table style="width:100%; border-collapse: collapse; font-size: 14px;">             <tr>                 <td style="padding: 5px 0;"><b>Kategori</b></td>                 <td>: Very_High</td>             </tr>             <tr>                 <td style="padding: 5px 0;"><b>Rainfall</b></td>                 <td>: 89.11 mm</td>             </tr>             <tr>                 <td style="padding: 5px 0;"><b>Slope</b></td>                 <td>: 71.35°</td>             </tr>             <tr>                 <td style="padding: 5px 0;"><b>TWI</b></td>                 <td>: -8.58</td>             </tr>         </table>     </div>     </div>`)[0];
+                popup_44e24c3d3b2b1698057b7d4bd0c5d709.setContent(html_280a266d5712085dc7285e3ca4822b26);
+            
+        
+
+        marker_6337376cb3c9185959b12d88ebca2b1d.bindPopup(popup_44e24c3d3b2b1698057b7d4bd0c5d709)
+        ;
+
+        
+    
+    
+            marker_6337376cb3c9185959b12d88ebca2b1d.bindTooltip(
+                `<div>
+                     Klik untuk Detail - Very_High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6337376cb3c9185959b12d88ebca2b1d.setIcon(icon_06a0c36cfdcb7a3c567cf952195c4c19);
+            
+    
+            var marker_48771dd7a1cf620f9fb8b409bb26d9ea = L.marker(
+                [7.335, 3.86805555555555],
+                {
+}
+            ).addTo(map_30f5d7247fe075a78277bfcb14890b99);
+        
+    
+            var icon_6ed1609de810a2e0f281d29ea384f944 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d2616b13a6d1d7df8469bdcce8fba5a9 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_0ce39188b3cdcc0e2dc6b301424946f4 = $(`<div id="html_0ce39188b3cdcc0e2dc6b301424946f4" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; width: 200px;">         <h3 style="margin-bottom:10px;">Detail Titik Flood</h3>         <hr style="border: 0.5px solid #ccc;">         <table style="width:100%; border-collapse: collapse; font-size: 14px;">             <tr>                 <td style="padding: 5px 0;"><b>Kategori</b></td>                 <td>: Moderate</td>             </tr>             <tr>                 <td style="padding: 5px 0;"><b>Rainfall</b></td>                 <td>: 72.02 mm</td>             </tr>             <tr>                 <td style="padding: 5px 0;"><b>Slope</b></td>                 <td>: 68.00°</td>             </tr>             <tr>                 <td style="padding: 5px 0;"><b>TWI</b></td>                 <td>: -9.09</td>             </tr>         </table>     </div>     </div>`)[0];
+                popup_d2616b13a6d1d7df8469bdcce8fba5a9.setContent(html_0ce39188b3cdcc0e2dc6b301424946f4);
+            
+        
+
+        marker_48771dd7a1cf620f9fb8b409bb26d9ea.bindPopup(popup_d2616b13a6d1d7df8469bdcce8fba5a9)
+        ;
+
+        
+    
+    
+            marker_48771dd7a1cf620f9fb8b409bb26d9ea.bindTooltip(
+                `<div>
+                     Klik untuk Detail - Moderate
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_48771dd7a1cf620f9fb8b409bb26d9ea.setIcon(icon_6ed1609de810a2e0f281d29ea384f944);
+            
+    
+            var tile_layer_8223b3cbdabde85866d0ca419cec2e72 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors", "detect_retina": false, "max_native_zoom": 19, "max_zoom": 19, "min_zoom": 0, "no_wrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            );
+            var mini_map_babeb5cb558336ad48d8abe7c01c4180 = new L.Control.MiniMap(
+                tile_layer_8223b3cbdabde85866d0ca419cec2e72,
+                {
+  "position": "bottomright",
+  "width": 150,
+  "height": 150,
+  "collapsedWidth": 25,
+  "collapsedHeight": 25,
+  "zoomLevelOffset": -5,
+  "centerFixed": false,
+  "zoomAnimation": false,
+  "toggleDisplay": true,
+  "autoToggleDisplay": false,
+  "minimized": false,
+}
+            );
+            map_30f5d7247fe075a78277bfcb14890b99.addControl(mini_map_babeb5cb558336ad48d8abe7c01c4180);
+        
+</script>
+</html>
